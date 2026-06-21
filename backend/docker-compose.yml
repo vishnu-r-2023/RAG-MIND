@@ -1,0 +1,49 @@
+services:
+  backend:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      DATABASE_URL: sqlite:///./app.db
+      SECRET_KEY: change-me
+      ACCESS_TOKEN_EXPIRE_MINUTES: 60
+      EMBEDDING_MODEL_NAME: sentence-transformers/all-MiniLM-L6-v2
+      CHROMA_PERSIST_DIR: /app/vector_db
+      UPLOAD_DIR: /app/storage/uploads
+      MAX_UPLOAD_MB: 20
+    volumes:
+      - ./:/app
+    depends_on:
+      - chromadb
+      - postgres
+      - ollama
+
+  chromadb:
+    image: chromadb/chroma:latest
+    ports:
+      - "8001:8000"
+    volumes:
+      - chroma_data:/chroma/chroma
+
+  postgres:
+    image: postgres:16
+    environment:
+      POSTGRES_DB: rag
+      POSTGRES_USER: rag
+      POSTGRES_PASSWORD: rag
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+
+  ollama:
+    image: ollama/ollama:latest
+    ports:
+      - "11434:11434"
+    volumes:
+      - ollama_data:/root/.ollama
+
+volumes:
+  chroma_data:
+  postgres_data:
+  ollama_data:

@@ -1,0 +1,33 @@
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Logs and databases
+*.log
+*.err
+backend.log
+backend.err
+*.sqlite3
+*.db
+test_app.db
+
+# Storage and Vector DB
+storage/uploads/
+vector_db/
+vector_db_test/
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+.tmp_test/

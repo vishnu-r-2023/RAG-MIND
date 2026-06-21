@@ -1,0 +1,61 @@
+/* Design Token System */
+
+:root {
+  /* Palette */
+  --color-bg-base:        #000000;
+  --color-bg-surface:     #121212;
+  --color-bg-elevated:    #1c1c1e;
+  --color-bg-hover:       rgba(255, 255, 255, 0.05);
+  --color-border:         rgba(255, 255, 255, 0.08);
+  --color-border-focus:   rgba(255, 255, 255, 0.2);
+
+  --color-accent:         #f4f4f5;   /* primary interactive */
+  --color-accent-hover:   #ffffff;
+  --color-accent-muted:   rgba(255, 255, 255, 0.08);
+
+  --color-text-primary:   #f4f4f5;
+  --color-text-secondary: #a1a1aa;
+  --color-text-muted:     #71717a;
+
+  --color-success:        #34d399;
+  --color-warning:        #fbbf24;
+  --color-error:          #ffb4ab;
+
+  /* Typography */
+  --font-display:  'Inter', system-ui, sans-serif;
+  --font-body:     'Inter', system-ui, sans-serif;
+  --font-mono:     'JetBrains Mono', 'Fira Code', monospace;
+
+  --text-xs:   0.75rem;   /* 12px — captions, timestamps */
+  --text-sm:   0.875rem;  /* 14px — sidebar items, labels */
+  --text-base: 1rem;      /* 16px — body, chat messages */
+  --text-lg:   1.125rem;  /* 18px — section headers */
+  --text-xl:   1.25rem;   /* 20px — page titles */
+
+  /* Spacing */
+  --space-1:  4px;
+  --space-2:  8px;
+  --space-3:  12px;
+  --space-4:  16px;
+  --space-6:  24px;
+  --space-8:  32px;
+  --space-12: 48px;
+
+  /* Radius */
+  --radius-sm:  6px;
+  --radius-md:  10px;
+  --radius-lg:  16px;
+  --radius-xl:  24px;
+  --radius-full: 9999px;
+
+  /* Shadows */
+  --shadow-card:   0 1px 3px rgba(0, 0, 0, 0.3), 0 1px 8px rgba(0, 0, 0, 0.2);
+  --shadow-modal:  0 8px 32px rgba(0, 0, 0, 0.5);
+  --shadow-glow:   0 0 20px rgba(255, 255, 255, 0.03);
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --duration-fast:   120ms;
+  --duration-base:   200ms;
+  --duration-slow:   350ms;
+}
