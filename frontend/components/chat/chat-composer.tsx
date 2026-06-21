@@ -26,7 +26,7 @@ export function ChatComposer({ disabled, onSubmit }: ChatComposerProps) {
     const textarea = textareaRef.current;
     if (!textarea) return;
     textarea.style.height = "auto";
-    const nextHeight = Math.min(textarea.scrollHeight, 150);
+    const nextHeight = Math.min(textarea.scrollHeight, 135);
     textarea.style.height = `${nextHeight}px`;
   }, [value]);
 
@@ -70,7 +70,7 @@ export function ChatComposer({ disabled, onSubmit }: ChatComposerProps) {
           ref={textareaRef}
           id="chat-composer"
           aria-label="Message"
-          className="max-h-[150px] min-h-[40px] resize-none border-0 bg-transparent py-2.5 px-1 shadow-none focus-visible:ring-0 focus-visible:ring-offset-0 overflow-y-auto flex-1 w-full text-foreground placeholder:text-muted-foreground/40"
+          className="max-h-[135px] min-h-[36px] resize-none border-0 bg-transparent py-2.5 px-1 shadow-none focus-visible:ring-0 focus-visible:ring-offset-0 overflow-y-auto flex-1 w-full text-foreground placeholder:text-muted-foreground/40"
           placeholder="Ask RAG MIND about the documents..."
           value={value}
           onChange={(event) => setValue(event.target.value)}

@@ -384,12 +384,12 @@ export function ChatWindow() {
           </div>
           
           <div className="flex flex-col min-w-0">
-            <h1 className="text-sm md:text-base font-semibold text-white tracking-tight truncate max-w-[240px] md:max-w-[450px]">
+            <h1 className="text-sm md:text-base font-semibold text-white tracking-tight truncate max-w-[216px] md:max-w-[405px]">
               {displayTitle}
             </h1>
             <div className="flex items-center gap-1.5 mt-0.5">
               <span className={`w-1.5 h-1.5 rounded-full ${selectedDocuments.length > 0 ? 'bg-emerald-500 animate-pulse' : 'bg-zinc-500'}`} />
-              <span className="text-[10px] md:text-xs text-muted-foreground font-medium">
+              <span className="text-[9px] md:text-xs text-muted-foreground font-medium">
                 {selectedDocuments.length > 0 
                   ? `${selectedDocuments.length} document${selectedDocuments.length > 1 ? 's' : ''} in context`
                   : 'No document context'}
@@ -403,11 +403,11 @@ export function ChatWindow() {
           {selectedDocuments.length > 0 && (
             <div className="hidden md:flex items-center gap-1.5 rounded-xl bg-white/[0.02] border border-white/5 px-3 py-1.5 text-xs text-white">
               <FileText className="h-3.5 w-3.5 text-primary shrink-0" />
-              <span className="truncate max-w-[120px] font-medium">
+              <span className="truncate max-w-[108px] font-medium">
                 {selectedDocuments[0].filename}
               </span>
               {selectedDocuments.length > 1 && (
-                <span className="text-[10px] text-muted-foreground font-bold">
+                <span className="text-[9px] text-muted-foreground font-bold">
                   +{selectedDocuments.length - 1} more
                 </span>
               )}
@@ -490,7 +490,7 @@ export function ChatWindow() {
                         className="flex items-center gap-2 rounded-xl bg-white/5 border border-white/5 pl-3 pr-2 py-1.5 text-xs text-white"
                       >
                         <FileText className="h-3.5 w-3.5 text-primary shrink-0" />
-                        <span className="truncate max-w-[180px]" title={doc.filename}>{doc.filename}</span>
+                        <span className="truncate max-w-[162px]" title={doc.filename}>{doc.filename}</span>
                         <button 
                           onClick={() => toggleDocument(doc.id)}
                           className="rounded-full p-0.5 hover:bg-white/10 text-muted-foreground hover:text-white transition-colors"
@@ -612,7 +612,7 @@ export function ChatWindow() {
                           <p className="text-sm font-medium text-white truncate" title={doc.filename}>
                             {doc.filename}
                           </p>
-                          <p className="text-[10px] text-muted-foreground mt-0.5">
+                          <p className="text-[9px] text-muted-foreground mt-0.5">
                             {doc.pages ? `${doc.pages} pages` : 'Unknown pages'} · {doc.chunk_count} chunks
                           </p>
                         </div>

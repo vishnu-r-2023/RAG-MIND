@@ -92,13 +92,13 @@ export function UploadDropzone() {
       <div
         {...getRootProps()}
         className={cn(
-          "focus-ring glass-panel p-12 rounded-2xl glow-hover transition-all duration-500 relative min-h-[360px] flex flex-col items-center justify-center text-center cursor-pointer group",
+          "focus-ring glass-panel p-12 rounded-2xl glow-hover transition-all duration-500 relative min-h-[324px] flex flex-col items-center justify-center text-center cursor-pointer group",
           isDragActive && "bg-white/5 border-primary/50 scale-[0.99]"
         )}
       >
         {/* SVG Animated Border */}
-        <svg className="absolute inset-4 w-[calc(100%-32px)] h-[calc(100%-32px)] pointer-events-none" preserveAspectRatio="none">
-          <rect className="animate-dash" fill="none" height="100%" rx="16" stroke="rgba(148, 125, 255, 0.2)" strokeWidth="2" width="100%" x="0" y="0"></rect>
+        <svg className="absolute inset-4 w-[calc(100%-2rem)] h-[calc(100%-2rem)] pointer-events-none" preserveAspectRatio="none">
+          <rect className="animate-dash" fill="none" height="100%" rx="14.4" stroke="rgba(148, 125, 255, 0.2)" strokeWidth="2" width="100%" x="0" y="0"></rect>
         </svg>
 
         <input {...getInputProps()} aria-label="Upload documents" />
@@ -134,7 +134,7 @@ export function UploadDropzone() {
               <span className="w-1 h-1 rounded-full bg-white/20"></span>
               <span className="flex items-center gap-1">TXT</span>
             </div>
-            <span className="px-2 py-0.5 rounded bg-white/5 text-[9px] text-muted-foreground uppercase tracking-widest border border-white/5">
+            <span className="px-2 py-0.5 rounded bg-white/5 text-[8px] text-muted-foreground uppercase tracking-widest border border-white/5">
               Max size: {formatBytes(MAX_UPLOAD_SIZE)} per file
             </span>
           </div>

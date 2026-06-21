@@ -77,7 +77,7 @@ export function SettingsPanel() {
       {/* SECTION: Appearance */}
       <div className="space-y-4">
         <h3 className="text-xs font-semibold text-muted-foreground uppercase tracking-wider">Appearance</h3>
-        <div className="grid gap-4 md:grid-cols-[240px_1fr] md:items-center">
+        <div className="grid gap-4 md:grid-cols-[216px_1fr] md:items-center">
           <div>
             <Label className="text-sm font-medium text-foreground">Theme</Label>
             <p className="text-xs text-muted-foreground mt-0.5">Choose the interface color mode.</p>
@@ -113,7 +113,7 @@ export function SettingsPanel() {
         <h3 className="text-xs font-semibold text-muted-foreground uppercase tracking-wider">AI Configuration</h3>
 
         {/* Provider */}
-        <div className="grid gap-4 md:grid-cols-[240px_1fr] md:items-center">
+        <div className="grid gap-4 md:grid-cols-[216px_1fr] md:items-center">
           <div>
             <Label className="text-sm font-medium text-foreground">LLM Provider</Label>
             <p className="text-xs text-muted-foreground mt-0.5">Select your preferred inference provider.</p>
@@ -134,7 +134,7 @@ export function SettingsPanel() {
         </div>
 
         {/* Model */}
-        <div className="grid gap-4 md:grid-cols-[240px_1fr] md:items-start">
+        <div className="grid gap-4 md:grid-cols-[216px_1fr] md:items-start">
           <div>
             <Label className="text-sm font-medium text-foreground">Model</Label>
             <p className="text-xs text-muted-foreground mt-0.5">Choose the specific model to run queries against.</p>
@@ -166,7 +166,7 @@ export function SettingsPanel() {
         </div>
 
         {/* Temperature */}
-        <div className="grid gap-4 md:grid-cols-[240px_1fr] md:items-center">
+        <div className="grid gap-4 md:grid-cols-[216px_1fr] md:items-center">
           <div>
             <Label className="text-sm font-medium text-foreground">Temperature</Label>
             <p className="text-xs text-muted-foreground mt-0.5">Lower values make responses more deterministic.</p>
@@ -188,7 +188,7 @@ export function SettingsPanel() {
         </div>
 
         {/* Streaming */}
-        <div className="grid gap-4 md:grid-cols-[240px_1fr] md:items-center">
+        <div className="grid gap-4 md:grid-cols-[216px_1fr] md:items-center">
           <div>
             <Label className="text-sm font-medium text-foreground">Streaming</Label>
             <p className="text-xs text-muted-foreground mt-0.5">Tokens render live on arrival.</p>
@@ -213,7 +213,7 @@ export function SettingsPanel() {
         <h3 className="text-xs font-semibold text-muted-foreground uppercase tracking-wider">Retrieval</h3>
 
         {/* Chunks returned */}
-        <div className="grid gap-4 md:grid-cols-[240px_1fr] md:items-center">
+        <div className="grid gap-4 md:grid-cols-[216px_1fr] md:items-center">
           <div>
             <Label className="text-sm font-medium text-foreground">Chunks returned</Label>
             <p className="text-xs text-muted-foreground mt-0.5">Max context blocks pulled from the vector store.</p>
@@ -235,7 +235,7 @@ export function SettingsPanel() {
         </div>
 
         {/* Chunks sent to LLM */}
-        <div className="grid gap-4 md:grid-cols-[240px_1fr] md:items-center">
+        <div className="grid gap-4 md:grid-cols-[216px_1fr] md:items-center">
           <div>
             <Label className="text-sm font-medium text-foreground">Chunks sent to LLM</Label>
             <p className="text-xs text-muted-foreground mt-0.5">Top-k context blocks passed to model generation.</p>

@@ -70,11 +70,11 @@ export const ChatMessage = memo(function ChatMessage({ message, onRegenerate, is
             </div>
 
             {message.content && (
-              <div className="mt-3 flex items-center justify-between gap-4 text-[10px] opacity-70 select-none text-white/80">
+              <div className="mt-3 flex items-center justify-between gap-4 text-[9px] opacity-70 select-none text-white/80">
                 <button
                   type="button"
                   onClick={handleCopy}
-                  className="flex items-center gap-1.5 hover:text-white transition-colors text-[10px] font-medium"
+                  className="flex items-center gap-1.5 hover:text-white transition-colors text-[9px] font-medium"
                 >
                   {copied ? <Check className="h-3 w-3" /> : <Copy className="h-3 w-3" />}
                   <span>{copied ? "Copied" : "Copy"}</span>
@@ -136,7 +136,7 @@ export const ChatMessage = memo(function ChatMessage({ message, onRegenerate, is
                   <span>Regenerate</span>
                 </button>
               )}
-              {timeStr && <span className="ml-auto text-[10px] text-muted-foreground/50">{timeStr}</span>}
+              {timeStr && <span className="ml-auto text-[9px] text-muted-foreground/50">{timeStr}</span>}
             </div>
           )}
         </div>

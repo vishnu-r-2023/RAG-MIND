@@ -22,8 +22,7 @@ import type { ChatSessionSummary } from "@/types/history";
 
 const navItems = [
   { href: "/chat", label: "Chat", icon: Bot },
-  { href: "/upload", label: "Upload", icon: Upload },
-  { href: "/documents", label: "Docs", icon: FileText }
+  { href: "/upload", label: "Upload", icon: Upload }
 ];
 
 export function AppShell({ children }: { children: React.ReactNode }) {
@@ -53,7 +52,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
       <aside 
         className={cn(
           "sidebar-panel hidden shrink-0 lg:block transition-[width] duration-300 ease-[var(--ease-out)] relative",
-          isCollapsed ? "lg:w-[104px]" : "lg:w-[326px]"
+          isCollapsed ? "lg:w-[93.6px]" : "lg:w-[293.4px]"
         )}
       >
         <Sidebar isCollapsed={isCollapsed} onToggleCollapse={() => {
@@ -75,10 +74,10 @@ export function AppShell({ children }: { children: React.ReactNode }) {
               onClick={() => setMobileOpen(false)} 
             />
             <motion.aside 
-              initial={{ x: -326 }} 
+              initial={{ x: -293.4 }} 
               animate={{ x: 0 }} 
-              exit={{ x: -326 }} 
-              className="sidebar-panel relative z-50 h-full w-[326px] overflow-hidden"
+              exit={{ x: -293.4 }} 
+              className="sidebar-panel relative z-50 h-full w-[293.4px] overflow-hidden"
             >
               <Sidebar onNavigate={() => setMobileOpen(false)} />
             </motion.aside>
@@ -225,7 +224,7 @@ function Sidebar({
 
       <div className="relative z-10 flex h-full w-full flex-col flex-1 min-h-0">
         {/* Header Area */}
-        <div className="flex flex-col px-4 pt-2 pb-4">
+        <div className="flex flex-col px-4 pt-2 pb-1">
           <div className="flex items-center justify-between w-full">
             {!isCollapsed && (
               <div className="flex flex-col">
@@ -289,7 +288,7 @@ function Sidebar({
                   )}
                 >
                   <span className={cn("flex items-center", isCollapsed ? "gap-0" : "gap-3")}>
-                    <Icon className="h-[18px] w-[18px] shrink-0" aria-hidden="true" />
+                    <Icon className="h-[16.2px] w-[16.2px] shrink-0" aria-hidden="true" />
                     {!isCollapsed && <span className="truncate text-[1.02rem] font-medium">{item.label}</span>}
                   </span>
                 </Link>
@@ -322,7 +321,7 @@ function Sidebar({
               {sessionsQuery.isLoading ? (
                 <div className="space-y-2">
                   {Array.from({ length: 6 }).map((_, index) => (
-                    <Skeleton key={index} className="h-[58px] w-full" />
+                    <Skeleton key={index} className="h-[52.2px] w-full" />
                   ))}
                 </div>
               ) : filteredSessions.length ? (
@@ -412,11 +411,27 @@ function Sidebar({
               <LogOut className="h-4 w-4 shrink-0" aria-hidden="true" />
               {!isCollapsed && "Logout"}
             </Button>
+            <Link href="/documents" onClick={onNavigate} title="Docs" className="shrink-0">
+              <Button 
+                variant="ghost" 
+                size="icon" 
+                className={cn(
+                  "h-10 w-10 text-muted-foreground hover:text-foreground hover:bg-white/5 rounded-xl border border-transparent",
+                  pathname.startsWith("/documents") && "text-foreground bg-white/5 border-white/5"
+                )}
+                aria-label="Docs"
+              >
+                <FileText className="h-4 w-4 shrink-0" aria-hidden="true" />
+              </Button>
+            </Link>
             <Link href="/settings" onClick={onNavigate} title="Settings" className="shrink-0">
               <Button 
                 variant="ghost" 
                 size="icon" 
-                className="h-10 w-10 text-muted-foreground hover:text-foreground hover:bg-white/5 rounded-xl border border-transparent"
+                className={cn(
+                  "h-10 w-10 text-muted-foreground hover:text-foreground hover:bg-white/5 rounded-xl border border-transparent",
+                  pathname.startsWith("/settings") && "text-foreground bg-white/5 border-white/5"
+                )}
                 aria-label="Settings"
               >
                 <Settings className="h-4 w-4 shrink-0" aria-hidden="true" />
@@ -472,7 +487,7 @@ function HistoryItem({
     <div className="relative group">
       <div
         className={cn(
-          "flex h-[58px] items-center gap-2 rounded-xl border px-3 transition-all duration-150 ease-[var(--ease-out)]",
+          "flex h-[52.2px] items-center gap-2 rounded-xl border px-3 transition-all duration-150 ease-[var(--ease-out)]",
           active ? "border-primary/30 bg-white/5 shadow-sm" : "bg-transparent hover:bg-white/5 border-transparent"
         )}
       >

@@ -62,7 +62,7 @@ export function CitationList({ citations }: { citations?: Citation[] }) {
                 </button>
 
                 {isExcerptOpen && citation.text && (
-                  <div className="ml-7 rounded bg-background/50 border border-border p-2.5 text-[11px] font-mono whitespace-pre-wrap text-muted-foreground">
+                  <div className="ml-7 rounded bg-background/50 border border-border p-2.5 text-[9.9px] font-mono whitespace-pre-wrap text-muted-foreground">
                     &quot;{citation.text.trim()}&quot;
                   </div>
                 )}

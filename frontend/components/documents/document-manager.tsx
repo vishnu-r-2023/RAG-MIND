@@ -67,7 +67,7 @@ export function DocumentManager() {
   }
 
   return (
-    <div className="grid min-h-0 gap-6 xl:grid-cols-[1fr_360px]">
+    <div className="grid min-h-0 gap-6 xl:grid-cols-[1fr_324px]">
       <section className="min-w-0 space-y-6">
         <div className="rounded-md border bg-card p-5 shadow-soft">
           <div className="mb-4 flex items-start justify-between gap-4">
@@ -86,7 +86,7 @@ export function DocumentManager() {
           <div className="mt-4">
             {!deferredSemanticSearch ? (
               <EmptyState
-                className="min-h-[220px] border-0 bg-muted/20"
+                className="min-h-[198px] border-0 bg-muted/20"
                 icon={FileSearch}
                 title="Search your knowledge base"
                 description="Type a phrase to surface the strongest retrieval matches the chat model would use."
@@ -125,7 +125,7 @@ export function DocumentManager() {
               </div>
             ) : (
               <EmptyState
-                className="min-h-[220px] border-0 bg-muted/20"
+                className="min-h-[198px] border-0 bg-muted/20"
                 icon={FileSearch}
                 title="No strong matches"
                 description="Try a broader term or a direct quote from a source document."
@@ -153,7 +153,7 @@ export function DocumentManager() {
           </div>
         ) : documents.length ? (
           <div className="overflow-hidden rounded-md border bg-card">
-            <div className="hidden grid-cols-[56px_1.4fr_120px_100px_120px_140px] gap-4 border-b bg-muted/55 px-4 py-3 text-xs font-medium uppercase text-muted-foreground md:grid">
+            <div className="hidden grid-cols-[50.4px_1.4fr_108px_90px_108px_126px] gap-4 border-b bg-muted/55 px-4 py-3 text-xs font-medium uppercase text-muted-foreground md:grid">
               <span>Select</span>
               <span>Filename</span>
               <span>Uploaded</span>
@@ -163,7 +163,7 @@ export function DocumentManager() {
             </div>
             <div className="divide-y">
               {documents.map((document) => (
-                <div key={document.id} className="grid gap-3 p-4 md:grid-cols-[56px_1.4fr_120px_100px_120px_140px] md:items-center">
+                <div key={document.id} className="grid gap-3 p-4 md:grid-cols-[50.4px_1.4fr_108px_90px_108px_126px] md:items-center">
                   <Switch checked={selectedDocumentIds.includes(document.id)} onCheckedChange={() => toggleDocument(document.id)} aria-label={`Select ${document.filename}`} />
                   <div className="min-w-0">
                     <div className="flex items-center gap-2">
